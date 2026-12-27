@@ -15,17 +15,17 @@
 <p align="left">
 🎓 Estudiante de <strong>Ingeniería de Sistemas</strong> en la Universidad Nacional de San Cristóbal de Huamanga (UNSCH) - <strong>Quinto Superior</strong>
 
-💻 Desarrollador Frontend especializado en <strong>Angular, Java y JavaScript</strong>
+💻 Desarrollador Full Stack especializado en <strong>Angular, Python, Django, Java y JavaScript</strong>
 
 📊 Apasionado por el <strong>Análisis de Datos, Data Analytics y Business Intelligence</strong>
 
-🔧 Stack tecnológico actual: <strong>Java, JavaScript, TypeScript, Angular, Oracle Database, JBoss, MongoDB, PostgreSQL</strong>
+🔧 Stack tecnológico actual: <strong>Angular, TypeScript, JavaScript, Python, Django, Java, PostgreSQL, Oracle Database, MongoDB, JBoss, Docker, Google Cloud</strong>
 
 📈 Experiencia en desarrollo de aplicaciones web, gestión de bases de datos y visualización de información con <strong>Power BI y SQL</strong>
 
-🐍 Conocimientos en <strong>Python</strong> para análisis de datos (pandas, numpy) y Machine Learning
+🐍 <strong>Python</strong> para desarrollo backend con <strong>Django REST Framework</strong>, análisis de datos (pandas, numpy) y Machine Learning
 
-☁️ Familiarizado con computación en la nube: <strong>AWS y BigQuery</strong>
+☁️ Familiarizado con computación en la nube: <strong>Google Cloud (Cloud Run, Cloud SQL, BigQuery) y AWS</strong>
 
 🎯 <strong>Becario PRONABEC</strong> (Beca Permanencia) - Reconocimiento por excelencia académica
 
