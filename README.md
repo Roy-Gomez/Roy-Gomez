@@ -59,7 +59,7 @@
 
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=java,js,ts,angular,python,html,css,postgresql,mysql,mongodb,git,github,nodejs,powershell,aws,vscode,postman,docker,linux,dotnet,ps&perline=11" />
+    <img src="https://skillicons.dev/icons?i=java,js,ts,angular,python,django,html,css,sass,postgresql,mysql,mongodb,git,github,nodejs,powershell,aws,gcp,vscode,pycharm,idea,postman,docker,linux,dotnet,ps&perline=9" alt="Tecnologías" />
   </a>
 </p>
 
@@ -67,14 +67,21 @@
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI"/>
   <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white" alt="SQL Server"/>
   <img src="https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="Oracle Database"/>
+  <img src="https://img.shields.io/badge/Django_REST_Framework-A30000?style=for-the-badge&logo=django&logoColor=white" alt="Django REST Framework"/>
+  <img src="https://img.shields.io/badge/PrimeNG-DD0031?style=for-the-badge&logo=primeng&logoColor=white" alt="PrimeNG"/>
+  <img src="https://img.shields.io/badge/Apache_ECharts-AA344D?style=for-the-badge&logo=apacheecharts&logoColor=white" alt="Apache ECharts"/>
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" alt="Playwright"/>
+  <img src="https://img.shields.io/badge/DataGrip-000000?style=for-the-badge&logo=datagrip&logoColor=white" alt="DataGrip"/>
 </p>
 
 ### Stack Principal
-- **Frontend:** Angular, TypeScript, JavaScript, HTML5, CSS3
-- **Backend:** Java, JavaScript, .NET, JBoss
+- **Frontend:** Angular, TypeScript, JavaScript, PrimeNG, RxJS, HTML5, CSS3, Sass
+- **Backend:** Python, Django, Django REST Framework, Java, JavaScript, .NET, JBoss
 - **Bases de Datos:** Oracle Database, SQL Server, PostgreSQL, MongoDB, MySQL
-- **Analytics & BI:** Power BI, DAX, Python (pandas, numpy), SQL Server Management Studio
-- **Cloud & Tools:** AWS, BigQuery, Git, Docker
+- **Analytics & BI:** Power BI, DAX, Python (pandas, numpy), Apache ECharts, SQL Server Management Studio
+- **Cloud & DevOps:** Google Cloud (Cloud Run, Cloud SQL, BigQuery), AWS, Docker
+- **Documentos y automatización:** Playwright, jsreport, [DJreport](https://github.com/Roy-Gomez/djreport) *(proyecto propio)*
+- **IDEs y herramientas:** VS Code, PyCharm, IntelliJ IDEA, DataGrip, Postman
 - **Diseño:** Photoshop
 - **Control de Versiones:** Git, GitHub
 
