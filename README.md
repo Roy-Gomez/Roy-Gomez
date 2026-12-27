@@ -105,10 +105,6 @@
 <h2>GitHub Stats 📊</h2>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Roy-Gomez&theme=github_dark" alt="GitHub Contributions" />
-</p>
-
-<p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Roy-Gomez&theme=github_dark" alt="GitHub Stats" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Roy-Gomez&theme=github_dark" alt="Top Languages" />
 </p>
