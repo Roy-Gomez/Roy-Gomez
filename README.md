@@ -105,22 +105,17 @@
 <h2>GitHub Stats 📊</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=roygomezprado&show_icons=true&theme=dark&hide_border=false&count_private=true&cache_seconds=3600" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Roy-Gomez&theme=github_dark" alt="GitHub Contributions" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=roygomezprado&theme=dark&hide_border=false" alt="GitHub Streak Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Roy-Gomez&theme=github_dark" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Roy-Gomez&theme=github_dark" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=roygomezprado&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10&cache_seconds=3600" alt="Top Languages" />
+  <img src="https://streak-stats.demolab.com/?user=Roy-Gomez&theme=dark&background=0D1117" alt="GitHub Streak Stats" />
 </p>
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=roygomezprado&theme=radical&row=1&column=7&margin-h=15&margin-w=5&no-bg=true" alt="GitHub Trophies" />
-  </a>
-</div>
 
 <br>
 
