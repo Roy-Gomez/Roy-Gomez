@@ -32,7 +32,7 @@
 
 🏆 <strong>Primer puesto en Hackathon de Inteligencia Artificial</strong> - "Train your First AI Model with PyTorch"
 
-👥 <strong>Asambleísta Universitario</strong> UNSCH (Septiembre 2025 - Septiembre 2026)
+👥 <strong>Asambleísta Universitario</strong> UNSCH (2024 - 2025)
 
 🌟 Voluntario de Tecnología en <strong>Juegos Bolivarianos del Bicentenario Ayacucho 2024</strong> - Proyecto Legado
 
