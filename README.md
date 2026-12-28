@@ -40,7 +40,7 @@
 
 🔍 Áreas de interés: <strong>Data Science, Machine Learning, Business Intelligence, Desarrollo Full Stack y Cloud Computing</strong>
 
-💡 En búsqueda de oportunidades de prácticas preprofesionales en <strong>Data Analytics y Business Intelligence</strong>
+💡 En búsqueda de oportunidades en <strong>Data Analytics y Business Intelligence</strong>
 
 📍 Ubicación: Ayacucho, Perú
 
@@ -132,5 +132,5 @@
 ---
 
 <p align="center">
-  <i>Abierto a oportunidades de prácticas preprofesionales en Data Analytics y Business Intelligence</i>
+  <i>Abierto a oportunidades en Data Analytics y Business Intelligence</i>
 </p>
