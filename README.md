@@ -6,6 +6,7 @@
   <a href="https://www.instagram.com/roygp_17/" target="_blank"><img align="center" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="roygp_17"/></a>
   <a href="https://open.spotify.com/user/1fkmu4x5heknhbgh11jcjd5ge?si=f061ea9d866e40fc" target="_blank"><img align="center" src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="spotify"/></a>
   <a href="mailto:roybrayamgp17@gmail.com" target="_blank"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="roybrayamgp17@gmail.com"/></a>
+  <a href="https://orcid.org/0009-0004-4605-4706" target="_blank"><img align="center" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID 0009-0004-4605-4706"/></a>
 </p>
 
 <br>
@@ -13,7 +14,7 @@
 <h2>Sobre mí 😃</h2>
 
 <p align="left">
-🎓 Estudiante de <strong>Ingeniería de Sistemas</strong> en la Universidad Nacional de San Cristóbal de Huamanga (UNSCH) - <strong>Quinto Superior</strong>
+🎓 Bachiller en <strong>Ingeniería de Sistemas</strong> por la Universidad Nacional de San Cristóbal de Huamanga (UNSCH) - <strong>Décimo Superior</strong>
 
 💻 Desarrollador Full Stack especializado en <strong>Angular, Python, Django, Java y JavaScript</strong>
 
@@ -50,8 +51,14 @@
 
 <h2>Educación 🎓</h2>
 
-- 🏫 **Universidad Nacional de San Cristóbal de Huamanga (UNSCH)** — Ingeniería de Sistemas
-- 🏫 **Universidad Nacional de Ingeniería (UNI)** — Ingeniería de Sistemas *(Movilidad Académica, mar. 2026 – jul. 2026)*
+- 🏫 **Universidad Nacional de San Cristóbal de Huamanga (UNSCH)** — Bachiller en Ingeniería de Sistemas *(Décimo Superior)*
+- 🏫 **Universidad Nacional de Ingeniería (UNI)** — Programa de Intercambio Estudiantil, Ingeniería de Sistemas *(Quinto Superior, mar. 2026 – jul. 2026)*
+
+<br>
+
+<h2>Publicaciones 📄</h2>
+
+- **Lightweight Deep Learning Architectures for Avocado Disease and Pest Recognition: Two Case Studies with Laboratory Fruit and Field Leaf Images** — *Agriculture* (MDPI), 2026, 16(22), 2524. Coautoría; primer autor: J. Yauri. [doi.org/10.3390/agriculture16222524](https://doi.org/10.3390/agriculture16222524)
 
 <br>
 
