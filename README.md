@@ -36,7 +36,7 @@
 
 🌟 Voluntario de Tecnología en <strong>Juegos Bolivarianos del Bicentenario Ayacucho 2024</strong> - Proyecto Legado
 
-🎓 Formación complementaria en inglés básico con comprensión de lectura de documentación técnica
+🎓 Inglés intermedio (B1), con lectura y comprensión de documentación técnica
 
 🔍 Áreas de interés: <strong>Data Science, Machine Learning, Business Intelligence, Desarrollo Full Stack y Cloud Computing</strong>
 
